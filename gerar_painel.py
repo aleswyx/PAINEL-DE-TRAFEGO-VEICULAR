@@ -697,7 +697,7 @@ def aba_erro():
 <div class="grid2">
 <div class="card"><h2>Erro da contagem manual</h2><p class="cap">Contagem original (C1) × recontagem nos vídeos (C2), bloco 28/10, 17:30–17:45.</p>{"".join(s)}</div>
 <div class="card"><h2>Resultado por classe</h2><div class="tw"><table><thead><tr><th>Classe</th><th>C1</th><th>C2</th><th>C1 − C2</th><th>Erro</th></tr></thead><tbody>{lin}</tbody></table></div>
-<p class="note">E% = |C1 − C2| / C2 × 100. Estimativa de um único bloco: deve ser lida como ordem de grandeza. O bloco de 28/10 das 18:00 às 18:15, com valor inicial incompatível com a capacidade física, foi recontado inteiro e o valor da recontagem foi adotado.</p></div>
+<p class="note">E% = |C1 − C2| / C2 × 100. Estimativa de um único bloco: deve ser lida como ordem de grandeza.</p></div>
 </div>
 <div class="card"><h2>Recontagem por trecho de 3 minutos</h2><p class="cap">Trechos sorteados com semente fixa, um por dia. Só o bloco 28/10 17:30–17:45 tem contagem original comparável.</p>
 <div class="tw"><table><thead><tr><th>Dia</th><th>Trecho</th><th>Automóveis</th><th>Motos</th><th>Pesados</th><th>Total</th><th>Entra no erro?</th></tr></thead><tbody>{tr}</tbody></table></div></div>
